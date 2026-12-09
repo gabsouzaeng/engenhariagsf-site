@@ -176,25 +176,22 @@ em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--blue));-
 .badge.live{background:#22d3d61f;color:var(--cyan)}
 .badge.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan)}
 .badge.soon{background:#eef4f6;color:#5a7584}
-.nexo h3{font-size:clamp(30px,3.2vw,42px);font-weight:800;margin:20px 0 14px}
+.nexo h3{font-size:clamp(30px,3.2vw,42px);font-weight:800;margin:22px 0 16px;line-height:0}
+.nexo h3 img{height:clamp(48px,4.6vw,62px);width:auto;margin-left:-4px}
 .nexo p{color:#b0c6d0;font-size:16px;max-width:460px}
 .nexo-feats{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:26px 0 32px;padding:0;list-style:none}
 .nexo-feats li{font-size:14px;color:#d6e6ec;display:flex;gap:9px;align-items:center}
 .nexo-feats li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:#22d3d633 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%2322d3d6' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
-.nexo-visual{background:linear-gradient(145deg,#0f3550,#081d2c);display:grid;place-items:center;padding:44px}
-.app{width:100%;max-width:440px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px -20px #000a;color:var(--ink)}
-.app-top{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;background:#0c2b40;color:#fff;font-size:13px;font-weight:700}
-.app-top span{color:var(--cyan)}
-.app-top small{font-weight:500;color:#8fb0bf;font-size:11px}
-.app-body{padding:16px;display:grid;gap:10px}
-.app-row{display:flex;justify-content:space-between;align-items:center;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font-size:12.5px}
-.app-row b{font-weight:700;display:block;font-size:13px}
-.app-row small{color:var(--muted)}
-.pill{font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:99px}
-.pill.g{background:#dcf7f3;color:#0b7a6e}.pill.y{background:#fff3d6;color:#946200}.pill.b{background:#e1f0fd;color:#155e96}
-.app-bars{display:flex;align-items:flex-end;gap:6px;height:64px;padding:6px 2px 0}
-.app-bars i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(var(--cyan),var(--blue))}
-.app-note{font-size:11px;color:#7f9aa8;text-align:center;margin-top:14px}
+.nexo-visual{position:relative;background:radial-gradient(ellipse at 70% 30%,#1a6fe63a,transparent 60%),linear-gradient(145deg,#0f3550,#081d2c);display:flex;flex-direction:column;justify-content:center;padding:48px 0 40px 48px;min-height:100%}
+.shots{position:relative;padding-bottom:22%}
+.win{background:#fff;border-radius:12px 0 0 12px;overflow:hidden;box-shadow:0 30px 70px -20px #000c,0 0 0 1px #ffffff14}
+.win-bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 12px;background:#e9eef2;border-bottom:1px solid #d8e0e6}
+.win-bar i{width:9px;height:9px;border-radius:50%;background:#c7d1d8}
+.win-bar span{margin-left:10px;flex:1;max-width:220px;height:15px;border-radius:5px;background:#fff;font-size:9.5px;line-height:15px;color:#6b8392;padding-left:8px;font-weight:600}
+.win img{display:block;width:100%;height:auto}
+.win-main{width:118%}
+.win-float{position:absolute;left:-18px;bottom:0;width:62%;border-radius:12px;box-shadow:0 26px 60px -14px #000e,0 0 0 1px #ffffff1f}
+.app-note{font-size:12px;color:#8fb0bf;margin:22px 48px 0 0;text-align:center}
 
 
 /* Process */
@@ -281,7 +278,8 @@ em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--blue));-
   .hero-inner{padding:76px 0 70px}
   .eng-grid,.steps,.timeline,.footer-top{grid-template-columns:1fr}
   .nexo-copy{padding:34px 26px}
-  .nexo-visual{padding:26px}
+  .nexo-visual{padding:30px 0 26px 26px}
+  .app-note{margin-right:26px}
   .nexo-feats{grid-template-columns:1fr}
   .quote{padding:34px 26px}
   .hero-actions .btn,.contact-actions .btn{width:100%;justify-content:center}
@@ -477,7 +475,7 @@ em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--blue));-
     <div class="nexo reveal">
       <div class="nexo-copy">
         <span class="badge live">Disponível</span>
-        <h3>NexoGSF</h3>
+        <h3><img src="assets/nexo/nexogsf-logo-escuro.webp" width="480" height="150" alt="NexoGSF" loading="lazy"></h3>
         <p>A plataforma que conecta escritório e campo. Tudo o que acontece na obra, organizado em um só lugar.</p>
         <ul class="nexo-feats">
           <li>Clientes e obras</li><li>Equipes e agenda</li><li>Diário de obra</li><li>Medições</li>
@@ -486,18 +484,17 @@ em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--blue));-
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
       </div>
       <div class="nexo-visual">
-        <div>
-          <div class="app" aria-hidden="true">
-            <div class="app-top"><div>Nexo<span>GSF</span></div><small>Obras ativas</small></div>
-            <div class="app-body">
-              <div class="app-row"><div><b>Pavimentação – Trecho A</b><small>Diário enviado hoje</small></div><span class="pill g">Em dia</span></div>
-              <div class="app-row"><div><b>Loteamento Jardim Norte</b><small>Medição 04 pendente</small></div><span class="pill y">Atenção</span></div>
-              <div class="app-row"><div><b>Rede de drenagem – Av. Central</b><small>Equipe em campo</small></div><span class="pill b">Em campo</span></div>
-              <div class="app-bars"><i style="height:45%"></i><i style="height:62%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:66%"></i><i style="height:88%"></i><i style="height:74%"></i><i style="height:95%"></i></div>
-            </div>
-          </div>
-          <p class="app-note">Visualização ilustrativa</p>
+        <div class="shots">
+          <figure class="win win-main" style="margin:0">
+            <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>nexogsf.com.br</span></div>
+            <img src="assets/nexo/agenda.webp" width="1400" height="855" loading="lazy" alt="Agenda de campo do NexoGSF com as atividades das equipes no mês">
+          </figure>
+          <figure class="win win-float" style="margin:0">
+            <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="assets/nexo/diarios.webp" width="1400" height="855" loading="lazy" alt="Tela de Diários de Campo do NexoGSF com serviços executados e aprovados">
+          </figure>
         </div>
+        <p class="app-note">Telas reais da plataforma · dados de demonstração</p>
       </div>
     </div>
 
